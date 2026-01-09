@@ -5,8 +5,10 @@ node_modules/
 
 # Build outputs
 dist/
-packages/*/dist/
 *.tsbuildinfo
+
+# Packages directory (each package has its own git repo)
+packages/
 
 # Environment
 .env
@@ -43,7 +45,6 @@ node_modules/
 .baseline/
 !baseline.json
 !baseline.project.json
-packages/*/baseline.project.json
 
 # Editor workspace files (generated)
 workspace.code-workspace

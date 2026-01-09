@@ -3,17 +3,17 @@
 		{
 			"id": "core",
 			"location": "https://github.com/Baseline-Operations/core.git",
-			"version": "main"
+			"branch": "main"
 		},
 		{
 			"id": "cli",
 			"location": "https://github.com/Baseline-Operations/cli.git",
-			"version": "main"
+			"branch": "main"
 		},
 		{
 			"id": "gui",
 			"location": "https://github.com/Baseline-Operations/gui.git",
-			"version": "main"
+			"branch": "main"
 		}
 	],
 	"languages": {
